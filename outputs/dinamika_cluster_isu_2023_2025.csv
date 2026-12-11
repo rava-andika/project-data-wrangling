@@ -1,0 +1,515 @@
+﻿kode_kabupaten,nama_kabupaten_resmi,nama_provinsi,kode_provinsi,CDI_2023,CDI_2024,CDI_2025,perubahan_CDI_2023_2025,status_perubahan,cluster_2023,cluster_2024,cluster_2025,isu_2023,isu_2024,isu_2025,status_cluster_2023_2025,status_isu_2023_2025
+11.01,Kabupaten Aceh Selatan,Aceh,11,21.509999999999998,18.085,15.555,-5.954999999999998,Membaik,1.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Membaik (turun klaster),Tetap
+11.02,Kabupaten Aceh Tenggara,Aceh,11,23.439999999999998,22.294999999999995,18.545,-4.894999999999996,Membaik,1.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Membaik (turun klaster),Tetap
+11.03,Kabupaten Aceh Timur,Aceh,11,23.765,20.989999999999995,19.119999999999997,-4.645000000000003,Membaik,1.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Membaik (turun klaster),Tetap
+11.04,Kabupaten Aceh Tengah,Aceh,11,8.185000000000002,12.695,9.045000000000002,0.8599999999999994,Relatif stabil,0.0,0.0,0.0,Seimbang,Seimbang,Sanitasi,Tetap,Bergeser
+11.05,Kabupaten Aceh Barat,Aceh,11,6.375,6.195,5.085000000000001,-1.2899999999999991,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+11.06,Kabupaten Aceh Besar,Aceh,11,9.150000000000006,9.509999999999998,7.604999999999997,-1.5450000000000088,Relatif stabil,0.0,0.0,0.0,Sanitasi,Seimbang,Sanitasi,Tetap,Tetap
+11.07,Kabupaten Pidie,Aceh,11,26.020000000000003,24.275000000000002,26.1,0.0799999999999983,Relatif stabil,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+11.08,Kabupaten Aceh Utara,Aceh,11,14.79,12.405000000000001,9.365000000000002,-5.424999999999997,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+11.09,Kabupaten Simeulue,Aceh,11,22.115000000000002,20.349999999999994,17.965000000000003,-4.149999999999999,Membaik,1.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Membaik (turun klaster),Tetap
+11.10,Kabupaten Aceh Singkil,Aceh,11,24.04,28.590000000000003,25.650000000000006,1.6100000000000065,Relatif stabil,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+11.11,Kabupaten Bireuen,Aceh,11,11.21,10.839999999999996,9.325000000000003,-1.884999999999998,Relatif stabil,0.0,0.0,0.0,Sanitasi,Seimbang,Seimbang,Tetap,Bergeser
+11.12,Kabupaten Aceh Barat Daya,Aceh,11,21.310000000000002,17.744999999999997,17.450000000000003,-3.8599999999999994,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+11.13,Kabupaten Gayo Lues,Aceh,11,37.155,34.64,28.97,-8.185000000000002,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+11.14,Kabupaten Aceh Jaya,Aceh,11,16.65,15.269999999999996,12.214999999999996,-4.435000000000002,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+11.15,Kabupaten Nagan Raya,Aceh,11,12.0,10.965000000000003,9.765,-2.2349999999999994,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+11.16,Kabupaten Aceh Tamiang,Aceh,11,16.945,12.524999999999999,12.590000000000003,-4.354999999999997,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Seimbang,Tetap,Bergeser
+11.17,Kabupaten Bener Meriah,Aceh,11,13.899999999999999,13.485,10.235,-3.664999999999999,Membaik,0.0,0.0,0.0,Seimbang,Air minum,Air minum,Tetap,Bergeser
+11.18,Kabupaten Pidie Jaya,Aceh,11,15.835,12.32,13.924999999999997,-1.9100000000000037,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+11.71,Kota Banda Aceh,Aceh,11,0.730000000000004,0.7800000000000011,0.49499999999999744,-0.23500000000000654,Relatif stabil,0.0,0.0,0.0,Seimbang,Seimbang,Seimbang,Tetap,Tetap
+11.72,Kota Sabang,Aceh,11,6.685000000000002,7.089999999999996,4.560000000000002,-2.125,Membaik,0.0,0.0,0.0,Seimbang,Air minum,Seimbang,Tetap,Tetap
+11.73,Kota Lhokseumawe,Aceh,11,5.664999999999999,4.440000000000005,4.375,-1.2899999999999991,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+11.74,Kota Langsa,Aceh,11,3.9849999999999994,3.8200000000000003,3.884999999999998,-0.10000000000000142,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+11.75,Kota Subulussalam,Aceh,11,40.510000000000005,40.59,34.345,-6.165000000000006,Membaik,1.0,1.0,1.0,Air minum,Air minum,Sanitasi,Tetap,Bergeser
+12.01,Kabupaten Tapanuli Tengah,Sumatera Utara,12,30.615,27.209999999999997,24.339999999999996,-6.275000000000002,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+12.02,Kabupaten Tapanuli Utara,Sumatera Utara,12,8.980000000000004,8.655000000000001,8.574999999999996,-0.40500000000000824,Relatif stabil,0.0,0.0,0.0,Seimbang,Sanitasi,Air minum,Tetap,Bergeser
+12.03,Kabupaten Tapanuli Selatan,Sumatera Utara,12,36.34,34.45,30.154999999999994,-6.185000000000009,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+12.04,Kabupaten Nias,Sumatera Utara,12,62.405,61.510000000000005,57.095,-5.310000000000002,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+12.05,Kabupaten Langkat,Sumatera Utara,12,6.529999999999994,8.780000000000001,7.399999999999999,0.8700000000000045,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+12.06,Kabupaten Karo,Sumatera Utara,12,9.380000000000003,6.945,5.050000000000004,-4.329999999999998,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+12.07,Kabupaten Deli Serdang,Sumatera Utara,12,3.854999999999997,2.875,3.2550000000000026,-0.5999999999999943,Relatif stabil,0.0,0.0,0.0,Seimbang,Seimbang,Seimbang,Tetap,Tetap
+12.08,Kabupaten Simalungun,Sumatera Utara,12,4.280000000000001,2.969999999999999,1.1499999999999986,-3.1300000000000026,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Seimbang,Tetap,Bergeser
+12.09,Kabupaten Asahan,Sumatera Utara,12,6.965000000000003,5.330000000000005,4.814999999999998,-2.1500000000000057,Membaik,0.0,0.0,0.0,Seimbang,Seimbang,Seimbang,Tetap,Tetap
+12.10,Kabupaten Labuhanbatu,Sumatera Utara,12,11.665,8.939999999999998,7.329999999999998,-4.335000000000001,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Seimbang,Tetap,Bergeser
+12.11,Kabupaten Dairi,Sumatera Utara,12,6.634999999999998,2.5999999999999943,2.615000000000002,-4.019999999999996,Membaik,0.0,0.0,0.0,Air minum,Seimbang,Seimbang,Tetap,Bergeser
+12.12,Kabupaten Toba,Sumatera Utara,12,5.349999999999994,4.074999999999996,4.494999999999997,-0.8549999999999969,Relatif stabil,0.0,0.0,0.0,Sanitasi,Seimbang,Seimbang,Tetap,Bergeser
+12.13,Kabupaten Mandailing Natal,Sumatera Utara,12,42.589999999999996,37.57,34.839999999999996,-7.75,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+12.14,Kabupaten Nias Selatan,Sumatera Utara,12,59.910000000000004,57.645,52.06,-7.850000000000001,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+12.15,Kabupaten Pakpak Bharat,Sumatera Utara,12,21.395000000000003,24.035000000000004,22.22,0.8249999999999957,Relatif stabil,1.0,1.0,1.0,Air minum,Air minum,Air minum,Tetap,Tetap
+12.16,Kabupaten Humbang Hasundutan,Sumatera Utara,12,4.035000000000004,2.174999999999997,2.655000000000001,-1.3800000000000026,Relatif stabil,0.0,0.0,0.0,Air minum,Seimbang,Seimbang,Tetap,Bergeser
+12.17,Kabupaten Samosir,Sumatera Utara,12,16.019999999999996,11.969999999999999,9.465000000000003,-6.554999999999993,Membaik,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+12.18,Kabupaten Serdang Bedagai,Sumatera Utara,12,4.589999999999996,3.414999999999999,2.414999999999999,-2.174999999999997,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+12.19,Kabupaten Batu Bara,Sumatera Utara,12,5.125,4.810000000000002,4.195,-0.9299999999999997,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+12.20,Kabupaten Padang Lawas Utara,Sumatera Utara,12,22.0,20.985,15.780000000000001,-6.219999999999999,Membaik,1.0,0.0,0.0,Sanitasi,Sanitasi,Seimbang,Membaik (turun klaster),Bergeser
+12.21,Kabupaten Padang Lawas,Sumatera Utara,12,22.845000000000006,18.205000000000005,22.994999999999997,0.14999999999999147,Relatif stabil,1.0,0.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+12.22,Kabupaten Labuhanbatu Selatan,Sumatera Utara,12,11.020000000000003,14.509999999999998,11.899999999999999,0.8799999999999955,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+12.23,Kabupaten Labuhanbatu Utara,Sumatera Utara,12,9.884999999999998,10.674999999999997,7.594999999999999,-2.289999999999999,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+12.24,Kabupaten Nias Utara,Sumatera Utara,12,47.91,40.39,33.114999999999995,-14.795000000000002,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+12.25,Kabupaten Nias Barat,Sumatera Utara,12,46.215,42.23,37.315,-8.900000000000006,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+12.71,Kota Medan,Sumatera Utara,12,4.450000000000003,3.5899999999999963,3.7949999999999946,-0.6550000000000082,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+12.72,Kota Pematangsiantar,Sumatera Utara,12,4.390000000000001,4.135000000000005,3.490000000000002,-0.8999999999999986,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+12.73,Kota Sibolga,Sumatera Utara,12,33.52,33.120000000000005,25.815000000000005,-7.704999999999998,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+12.74,Kota Tanjungbalai,Sumatera Utara,12,8.39,5.955000000000005,11.329999999999998,2.9399999999999977,Memburuk,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+12.75,Kota Binjai,Sumatera Utara,12,3.2550000000000026,2.4450000000000003,1.5,-1.7550000000000026,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Seimbang,Tetap,Bergeser
+12.76,Kota Tebing Tinggi,Sumatera Utara,12,3.6400000000000006,1.7950000000000017,1.2549999999999955,-2.385000000000005,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Seimbang,Tetap,Bergeser
+12.77,Kota Padangsidimpuan,Sumatera Utara,12,45.370000000000005,43.295,40.54,-4.830000000000005,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+12.78,Kota Gunungsitoli,Sumatera Utara,12,32.260000000000005,32.144999999999996,29.340000000000003,-2.9200000000000017,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+13.01,Kabupaten Pesisir Selatan,Sumatera Barat,13,18.185000000000002,15.534999999999997,12.61,-5.575000000000003,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+13.02,Kabupaten Solok,Sumatera Barat,13,28.945,27.799999999999997,28.65,-0.2950000000000017,Relatif stabil,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+13.03,Kabupaten Sijunjung,Sumatera Barat,13,29.11,26.725,24.190000000000005,-4.919999999999995,Membaik,1.0,1.0,1.0,Air minum,Air minum,Seimbang,Tetap,Bergeser
+13.04,Kabupaten Tanah Datar,Sumatera Barat,13,24.919999999999998,21.120000000000005,20.18,-4.739999999999998,Membaik,1.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Membaik (turun klaster),Tetap
+13.05,Kabupaten Padang Pariaman,Sumatera Barat,13,25.52,22.250000000000004,20.369999999999997,-5.150000000000002,Membaik,1.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Membaik (turun klaster),Tetap
+13.06,Kabupaten Agam,Sumatera Barat,13,16.47,16.659999999999997,14.11,-2.3599999999999994,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+13.07,Kabupaten Lima Puluh Kota,Sumatera Barat,13,34.985,33.525,31.689999999999998,-3.2950000000000017,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+13.08,Kabupaten Pasaman,Sumatera Barat,13,35.91,32.295,30.595000000000002,-5.314999999999994,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+13.09,Kabupaten Kepulauan Mentawai,Sumatera Barat,13,29.689999999999998,27.064999999999998,22.409999999999997,-7.280000000000001,Membaik,1.0,1.0,1.0,Air minum,Air minum,Air minum,Tetap,Tetap
+13.10,Kabupaten Dharmasraya,Sumatera Barat,13,23.465000000000003,22.005000000000003,23.765,0.29999999999999716,Relatif stabil,1.0,1.0,1.0,Air minum,Air minum,Air minum,Tetap,Tetap
+13.11,Kabupaten Solok Selatan,Sumatera Barat,13,32.6,32.099999999999994,28.805000000000003,-3.794999999999998,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+13.12,Kabupaten Pasaman Barat,Sumatera Barat,13,24.784999999999997,21.720000000000006,22.215000000000003,-2.569999999999993,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+13.71,Kota Padang,Sumatera Barat,13,11.399999999999999,12.064999999999998,12.235,0.8350000000000009,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+13.72,Kota Solok,Sumatera Barat,13,4.715000000000003,5.384999999999998,5.780000000000001,1.0649999999999977,Relatif stabil,0.0,0.0,0.0,Seimbang,Sanitasi,Sanitasi,Tetap,Bergeser
+13.73,Kota Sawahlunto,Sumatera Barat,13,9.68,9.57,11.130000000000003,1.4500000000000028,Relatif stabil,0.0,0.0,0.0,Seimbang,Seimbang,Sanitasi,Tetap,Bergeser
+13.74,Kota Padang Panjang,Sumatera Barat,13,12.310000000000002,11.115000000000002,7.994999999999997,-4.315000000000005,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+13.75,Kota Bukittinggi,Sumatera Barat,13,5.365000000000002,5.740000000000002,5.350000000000001,-0.015000000000000568,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+13.76,Kota Payakumbuh,Sumatera Barat,13,6.814999999999998,6.314999999999998,4.805,-2.009999999999998,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+13.77,Kota Pariaman,Sumatera Barat,13,10.669999999999995,9.195,8.120000000000005,-2.54999999999999,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+14.01,Kabupaten Kampar,Riau,14,9.709999999999994,8.090000000000003,2.8900000000000006,-6.819999999999993,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Seimbang,Tetap,Bergeser
+14.02,Kabupaten Indragiri Hulu,Riau,14,20.629999999999995,18.14,17.03,-3.5999999999999943,Membaik,1.0,0.0,0.0,Air minum,Air minum,Air minum,Membaik (turun klaster),Tetap
+14.03,Kabupaten Bengkalis,Riau,14,6.625,5.825000000000003,5.025000000000006,-1.5999999999999943,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Seimbang,Tetap,Bergeser
+14.04,Kabupaten Indragiri Hilir,Riau,14,26.3,22.155,19.57,-6.73,Membaik,1.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Membaik (turun klaster),Tetap
+14.05,Kabupaten  Pelalawan,Riau,14,15.945,15.519999999999996,10.334999999999994,-5.6100000000000065,Membaik,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+14.06,Kabupaten  Rokan Hulu,Riau,14,9.880000000000003,7.954999999999998,7.155000000000001,-2.7250000000000014,Membaik,0.0,0.0,0.0,Seimbang,Sanitasi,Air minum,Tetap,Bergeser
+14.07,Kabupaten  Rokan Hilir,Riau,14,16.865000000000002,16.21,10.625,-6.240000000000002,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Air minum,Tetap,Bergeser
+14.08,Kabupaten Siak,Riau,14,7.544999999999995,7.445,6.575000000000003,-0.9699999999999918,Relatif stabil,0.0,0.0,0.0,Sanitasi,Seimbang,Air minum,Tetap,Bergeser
+14.09,Kabupaten Kuantan Singingi,Riau,14,15.810000000000002,13.204999999999998,9.665,-6.145000000000003,Membaik,0.0,0.0,0.0,Air minum,Seimbang,Air minum,Tetap,Tetap
+14.10,Kabupaten Kepulauan Meranti,Riau,14,24.479999999999997,22.625,21.229999999999997,-3.25,Membaik,1.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Membaik (turun klaster),Tetap
+14.71,Kota Pekanbaru,Riau,14,2.8500000000000014,1.9450000000000003,1.7150000000000034,-1.134999999999998,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Seimbang,Tetap,Bergeser
+14.72,Kota Dumai,Riau,14,7.344999999999999,3.6000000000000014,3.2750000000000057,-4.069999999999993,Membaik,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+15.01,Kabupaten  Kerinci,Jambi,15,25.884999999999998,28.644999999999996,25.065000000000005,-0.8199999999999932,Relatif stabil,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+15.02,Kabupaten  Merangin,Jambi,15,31.474999999999998,28.615,27.799999999999997,-3.6750000000000007,Membaik,1.0,1.0,1.0,Air minum,Air minum,Air minum,Tetap,Tetap
+15.03,Kabupaten Sarolangun,Jambi,15,24.384999999999998,20.625,16.605000000000004,-7.779999999999994,Membaik,1.0,1.0,0.0,Air minum,Air minum,Air minum,Membaik (turun klaster),Tetap
+15.04,Kabupaten Batanghari,Jambi,15,17.270000000000003,14.915,12.909999999999997,-4.3600000000000065,Membaik,0.0,0.0,0.0,Seimbang,Seimbang,Air minum,Tetap,Bergeser
+15.05,Kabupaten  Muaro Jambi,Jambi,15,20.67,17.215000000000003,17.305,-3.365000000000002,Membaik,1.0,0.0,0.0,Air minum,Air minum,Air minum,Membaik (turun klaster),Tetap
+15.06,Kabupaten Tanjung Jabung Barat,Jambi,15,15.044999999999995,13.920000000000002,11.150000000000006,-3.894999999999989,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+15.07,Kabupaten Tanjung Jabung Timur,Jambi,15,19.065000000000005,19.08,16.615000000000002,-2.450000000000003,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+15.08,Kabupaten Bungo,Jambi,15,20.060000000000002,15.954999999999998,17.005000000000003,-3.0549999999999997,Membaik,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+15.09,Kabupaten Tebo,Jambi,15,22.275,16.700000000000003,16.714999999999996,-5.560000000000002,Membaik,1.0,0.0,0.0,Air minum,Air minum,Air minum,Membaik (turun klaster),Tetap
+15.71,Kota Jambi,Jambi,15,1.7550000000000026,3.6099999999999994,3.8000000000000043,2.0450000000000017,Memburuk,0.0,0.0,0.0,Seimbang,Seimbang,Seimbang,Tetap,Tetap
+15.72,Kota Sungai Penuh,Jambi,15,12.870000000000005,14.969999999999999,15.630000000000003,2.759999999999998,Memburuk,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+16.01,Kabupaten Ogan Komering Ulu,Sumatera Selatan,16,18.445,17.365000000000002,16.465000000000003,-1.9799999999999969,Relatif stabil,0.0,0.0,0.0,Seimbang,Seimbang,Air minum,Tetap,Bergeser
+16.02,Kabupaten Ogan Komering Ilir,Sumatera Selatan,16,24.839999999999996,25.200000000000003,19.545,-5.294999999999995,Membaik,1.0,1.0,0.0,Sanitasi,Sanitasi,Sanitasi,Membaik (turun klaster),Tetap
+16.03,Kabupaten Muara Enim,Sumatera Selatan,16,11.82,10.524999999999999,8.824999999999996,-2.9950000000000045,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Seimbang,Tetap,Bergeser
+16.04,Kabupaten Lahat,Sumatera Selatan,16,21.825000000000003,20.985,18.310000000000002,-3.5150000000000006,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+16.05,Kabupaten Musi Rawas,Sumatera Selatan,16,18.08,17.060000000000002,16.055,-2.0249999999999986,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+16.06,Kabupaten Musi Banyuasin,Sumatera Selatan,16,15.450000000000003,13.18,13.055,-2.395000000000003,Membaik,0.0,0.0,0.0,Sanitasi,Seimbang,Air minum,Tetap,Bergeser
+16.07,Kabupaten Banyuasin,Sumatera Selatan,16,22.405,21.089999999999996,17.295,-5.109999999999999,Membaik,1.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Membaik (turun klaster),Tetap
+16.08,Kabupaten Ogan Komering Ulu Timur,Sumatera Selatan,16,7.414999999999999,6.145000000000003,7.519999999999996,0.10499999999999687,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+16.09,Kabupaten Ogan Komering Ulu Selatan,Sumatera Selatan,16,28.309999999999995,24.965000000000003,20.045,-8.264999999999993,Membaik,1.0,1.0,0.0,Sanitasi,Sanitasi,Air minum,Membaik (turun klaster),Bergeser
+16.10,Kabupaten Ogan Ilir,Sumatera Selatan,16,24.365000000000002,25.32,26.32,1.9549999999999983,Relatif stabil,1.0,1.0,1.0,Seimbang,Seimbang,Air minum,Tetap,Bergeser
+16.11,Kabupaten Empat Lawang,Sumatera Selatan,16,33.125,30.33,31.775,-1.3500000000000014,Relatif stabil,1.0,1.0,1.0,Seimbang,Seimbang,Air minum,Tetap,Bergeser
+16.12,Kabupaten Penukal Abab Lematang Ilir,Sumatera Selatan,16,6.799999999999997,5.034999999999997,4.625,-2.174999999999997,Membaik,0.0,0.0,0.0,Air minum,Seimbang,Air minum,Tetap,Tetap
+16.13,Kabupaten Musi Rawas Utara,Sumatera Selatan,16,22.590000000000003,18.14,18.04,-4.550000000000004,Membaik,1.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Membaik (turun klaster),Tetap
+16.71,Kota Palembang,Sumatera Selatan,16,4.065000000000005,5.354999999999997,6.289999999999999,2.2249999999999943,Memburuk,0.0,0.0,0.0,Seimbang,Seimbang,Seimbang,Tetap,Tetap
+16.72,Kota Pagar Alam,Sumatera Selatan,16,25.07,23.279999999999998,20.305,-4.765000000000001,Membaik,1.0,1.0,0.0,Sanitasi,Sanitasi,Sanitasi,Membaik (turun klaster),Tetap
+16.73,Kota Lubuk Linggau,Sumatera Selatan,16,8.215000000000003,7.669999999999995,4.649999999999999,-3.565000000000005,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+16.74,Kota Prabumulih,Sumatera Selatan,16,3.9350000000000023,4.609999999999999,3.719999999999999,-0.2150000000000034,Relatif stabil,0.0,0.0,0.0,Seimbang,Seimbang,Sanitasi,Tetap,Bergeser
+17.01,Kabupaten Bengkulu Selatan,Bengkulu,17,26.735,23.659999999999997,19.46,-7.274999999999999,Membaik,1.0,1.0,0.0,Air minum,Air minum,Air minum,Membaik (turun klaster),Tetap
+17.02,Kabupaten Rejang Lebong,Bengkulu,17,39.61,36.295,30.284999999999997,-9.325000000000003,Membaik,1.0,1.0,1.0,Air minum,Air minum,Air minum,Tetap,Tetap
+17.03,Kabupaten Bengkulu Utara,Bengkulu,17,16.525,17.034999999999997,18.985,2.460000000000001,Memburuk,0.0,0.0,0.0,Seimbang,Air minum,Air minum,Tetap,Bergeser
+17.04,Kabupaten Kaur,Bengkulu,17,14.694999999999993,16.599999999999994,14.814999999999998,0.12000000000000455,Relatif stabil,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+17.05,Kabupaten Seluma,Bengkulu,17,20.949999999999996,20.395000000000003,23.455,2.5050000000000026,Memburuk,1.0,1.0,1.0,Air minum,Air minum,Air minum,Tetap,Tetap
+17.06,Kabupaten Mukomuko,Bengkulu,17,21.805,19.180000000000007,16.795,-5.009999999999998,Membaik,1.0,0.0,0.0,Air minum,Air minum,Air minum,Membaik (turun klaster),Tetap
+17.07,Kabupaten Lebong,Bengkulu,17,42.34,41.605000000000004,48.57,6.229999999999997,Memburuk,1.0,1.0,1.0,Sanitasi,Seimbang,Seimbang,Tetap,Bergeser
+17.08,Kabupaten Kepahiang,Bengkulu,17,34.305,34.495,33.635,-0.6700000000000017,Relatif stabil,1.0,1.0,1.0,Air minum,Air minum,Air minum,Tetap,Tetap
+17.09,Kabupaten Bengkulu Tengah,Bengkulu,17,33.245000000000005,33.195,30.909999999999997,-2.335000000000008,Membaik,1.0,1.0,1.0,Air minum,Air minum,Air minum,Tetap,Tetap
+17.71,Kota Bengkulu,Bengkulu,17,6.340000000000003,5.82,6.805,0.4649999999999963,Relatif stabil,0.0,0.0,0.0,Seimbang,Air minum,Air minum,Tetap,Bergeser
+18.01,Kabupaten Lampung Selatan,Lampung,18,7.285000000000004,4.039999999999999,4.140000000000001,-3.145000000000003,Membaik,0.0,0.0,0.0,Air minum,Seimbang,Seimbang,Tetap,Bergeser
+18.02,Kabupaten Lampung Tengah,Lampung,18,16.955,16.43,14.755000000000003,-2.1999999999999957,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Air minum,Tetap,Bergeser
+18.03,Kabupaten Lampung Utara,Lampung,18,26.019999999999996,26.475,24.72,-1.2999999999999972,Relatif stabil,1.0,1.0,1.0,Air minum,Air minum,Air minum,Tetap,Tetap
+18.04,Kabupaten Lampung Barat,Lampung,18,26.445,25.614999999999995,21.270000000000003,-5.174999999999997,Membaik,1.0,1.0,1.0,Air minum,Air minum,Air minum,Tetap,Tetap
+18.05,Kabupaten Tulang Bawang,Lampung,18,15.445,12.240000000000002,12.445,-3.0,Membaik,0.0,0.0,0.0,Seimbang,Seimbang,Air minum,Tetap,Bergeser
+18.06,Kabupaten Tanggamus,Lampung,18,34.235,30.35,27.925000000000004,-6.309999999999995,Membaik,1.0,1.0,1.0,Air minum,Air minum,Air minum,Tetap,Tetap
+18.07,Kabupaten Lampung Timur,Lampung,18,15.165,13.305,12.910000000000004,-2.2549999999999955,Membaik,0.0,0.0,0.0,Seimbang,Seimbang,Air minum,Tetap,Bergeser
+18.08,Kabupaten Way Kanan,Lampung,18,26.225,23.61,21.455000000000005,-4.769999999999996,Membaik,1.0,1.0,1.0,Air minum,Air minum,Air minum,Tetap,Tetap
+18.09,Kabupaten Pesawaran,Lampung,18,11.89,11.175000000000004,9.275000000000006,-2.614999999999995,Membaik,0.0,0.0,0.0,Seimbang,Seimbang,Sanitasi,Tetap,Bergeser
+18.10,Kabupaten Pringsewu,Lampung,18,7.82,9.985,7.710000000000001,-0.10999999999999943,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+18.11,Kabupaten Mesuji,Lampung,18,18.735,17.439999999999998,13.810000000000002,-4.924999999999997,Membaik,0.0,0.0,0.0,Seimbang,Seimbang,Air minum,Tetap,Bergeser
+18.12,Kabupaten Tulang Bawang Barat,Lampung,18,31.939999999999998,27.995000000000005,23.744999999999997,-8.195,Membaik,1.0,1.0,1.0,Air minum,Air minum,Air minum,Tetap,Tetap
+18.13,Kabupaten Pesisir Barat,Lampung,18,26.494999999999997,21.07,16.599999999999994,-9.895000000000003,Membaik,1.0,1.0,0.0,Air minum,Air minum,Air minum,Membaik (turun klaster),Tetap
+18.71,Kota Bandar Lampung,Lampung,18,4.545000000000002,5.789999999999999,6.575000000000003,2.030000000000001,Memburuk,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+18.72,Kota Metro,Lampung,18,2.6300000000000026,2.0349999999999966,2.884999999999998,0.25499999999999545,Relatif stabil,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+19.01,Kabupaten Bangka,Kepulauan Bangka Belitung,19,14.549999999999997,13.21,11.434999999999995,-3.115000000000002,Membaik,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+19.02,Kabupaten Belitung,Kepulauan Bangka Belitung,19,10.144999999999996,11.235,11.119999999999997,0.9750000000000014,Relatif stabil,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+19.03,Kabupaten Bangka Selatan,Kepulauan Bangka Belitung,19,18.505000000000003,15.280000000000001,17.004999999999995,-1.500000000000007,Relatif stabil,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+19.04,Kabupaten Bangka Tengah,Kepulauan Bangka Belitung,19,11.005000000000003,8.420000000000002,7.060000000000002,-3.9450000000000003,Membaik,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+19.05,Kabupaten Bangka Barat,Kepulauan Bangka Belitung,19,13.434999999999995,11.590000000000003,7.280000000000001,-6.154999999999994,Membaik,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+19.06,Kabupaten Belitung Timur,Kepulauan Bangka Belitung,19,17.07,18.78,17.525,0.4549999999999983,Relatif stabil,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+19.71,Kota Pangkal Pinang,Kepulauan Bangka Belitung,19,4.5,3.2850000000000037,1.1099999999999994,-3.3900000000000006,Membaik,0.0,0.0,0.0,Seimbang,Seimbang,Seimbang,Tetap,Tetap
+21.01,Kabupaten Bintan,Kepulauan Riau,21,14.395000000000003,13.75,12.125,-2.270000000000003,Membaik,0.0,0.0,0.0,Air minum,Air minum,Seimbang,Tetap,Bergeser
+21.02,Kabupaten Karimun,Kepulauan Riau,21,7.6200000000000045,9.100000000000001,7.425000000000004,-0.19500000000000028,Relatif stabil,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+21.03,Kabupaten Natuna,Kepulauan Riau,21,17.46,14.744999999999997,16.544999999999995,-0.9150000000000063,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+21.04,Kabupaten Lingga,Kepulauan Riau,21,22.635000000000005,22.47,15.760000000000005,-6.875,Membaik,1.0,1.0,0.0,Sanitasi,Sanitasi,Sanitasi,Membaik (turun klaster),Tetap
+21.05,Kabupaten Kepulauan Anambas,Kepulauan Riau,21,70.28999999999999,74.4,72.50999999999999,2.219999999999999,Memburuk,1.0,1.0,1.0,Seimbang,Seimbang,Sanitasi,Tetap,Bergeser
+21.71,Kota Batam,Kepulauan Riau,21,4.805,3.25,4.295000000000002,-0.509999999999998,Relatif stabil,0.0,0.0,0.0,Seimbang,Sanitasi,Sanitasi,Tetap,Bergeser
+21.72,Kota Tanjung Pinang,Kepulauan Riau,21,6.770000000000003,8.265,7.515000000000001,0.7449999999999974,Relatif stabil,0.0,0.0,0.0,Seimbang,Seimbang,Sanitasi,Tetap,Bergeser
+31.01,Kabupaten Administrasi Kepulauan Seribu,Daerah Khusus Ibukota Jakarta,31,12.969999999999999,8.985,5.675000000000004,-7.294999999999995,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+31.71,Kota Administrasi Jakarta Pusat,Daerah Khusus Ibukota Jakarta,31,3.4949999999999974,4.850000000000001,5.575000000000003,2.0800000000000054,Memburuk,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+31.72,Kota Administrasi Jakarta Utara,Daerah Khusus Ibukota Jakarta,31,5.455000000000005,4.380000000000003,3.664999999999999,-1.7900000000000063,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+31.73,Kota Administrasi Jakarta Barat,Daerah Khusus Ibukota Jakarta,31,3.4550000000000054,2.530000000000001,3.5,0.0449999999999946,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+31.74,Kota Administrasi Jakarta Selatan,Daerah Khusus Ibukota Jakarta,31,2.845000000000006,3.6950000000000003,3.2749999999999986,0.4299999999999926,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+31.75,Kota Administrasi Jakarta Timur,Daerah Khusus Ibukota Jakarta,31,2.905000000000001,1.4249999999999972,1.0949999999999989,-1.8100000000000023,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+32.01,Kabupaten Bogor,Jawa Barat,32,18.305,19.444999999999993,18.284999999999997,-0.020000000000003126,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+32.02,Kabupaten Sukabumi,Jawa Barat,32,30.535,29.400000000000002,25.244999999999997,-5.290000000000003,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+32.03,Kabupaten Cianjur,Jawa Barat,32,25.259999999999998,22.54,26.08,0.8200000000000003,Relatif stabil,1.0,0.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+32.04,Kabupaten Bandung,Jawa Barat,32,18.799999999999997,17.299999999999997,15.259999999999998,-3.539999999999999,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+32.05,Kabupaten Garut,Jawa Barat,32,32.095,32.31999999999999,29.13,-2.965,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+32.06,Kabupaten Tasikmalaya,Jawa Barat,32,29.82,29.27,28.224999999999998,-1.5950000000000024,Relatif stabil,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+32.07,Kabupaten Ciamis,Jawa Barat,32,17.115000000000002,13.229999999999997,14.964999999999996,-2.1500000000000057,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+32.08,Kabupaten Kuningan,Jawa Barat,32,10.200000000000003,8.719999999999999,5.755000000000003,-4.445,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+32.09,Kabupaten Cirebon,Jawa Barat,32,6.230000000000004,7.479999999999997,5.714999999999996,-0.5150000000000077,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+32.10,Kabupaten Majalengka,Jawa Barat,32,11.975000000000001,11.005000000000003,10.985,-0.990000000000002,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+32.11,Kabupaten Sumedang,Jawa Barat,32,16.015,13.225000000000001,8.465000000000003,-7.549999999999997,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+32.12,Kabupaten Indramayu,Jawa Barat,32,3.164999999999999,2.6700000000000017,4.274999999999999,1.1099999999999994,Relatif stabil,0.0,0.0,0.0,Seimbang,Seimbang,Sanitasi,Tetap,Bergeser
+32.13,Kabupaten Subang,Jawa Barat,32,5.689999999999998,5.509999999999998,4.854999999999997,-0.8350000000000009,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+32.14,Kabupaten Purwakarta,Jawa Barat,32,18.634999999999998,12.985,16.369999999999997,-2.2650000000000006,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+32.15,Kabupaten Karawang,Jawa Barat,32,9.435000000000002,8.39,7.954999999999998,-1.480000000000004,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+32.16,Kabupaten Bekasi,Jawa Barat,32,5.7549999999999955,7.039999999999999,5.734999999999999,-0.01999999999999602,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+32.17,Kabupaten Bandung Barat,Jawa Barat,32,25.400000000000002,28.365,26.36,0.9599999999999973,Relatif stabil,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+32.18,Kabupaten Pangandaran,Jawa Barat,32,15.07,10.670000000000002,9.670000000000002,-5.399999999999999,Membaik,0.0,0.0,0.0,Air minum,Seimbang,Air minum,Tetap,Tetap
+32.71,Kota Bogor,Jawa Barat,32,13.015,14.700000000000003,12.795000000000002,-0.21999999999999886,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+32.72,Kota Sukabumi,Jawa Barat,32,28.250000000000004,27.330000000000002,27.025,-1.225000000000005,Relatif stabil,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+32.73,Kota Bandung,Jawa Barat,32,23.16,23.24,21.92,-1.2399999999999984,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+32.74,Kota Cirebon,Jawa Barat,32,3.5800000000000054,3.1950000000000003,4.109999999999999,0.529999999999994,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+32.75,Kota Bekasi,Jawa Barat,32,1.355000000000004,1.0150000000000006,1.0849999999999937,-0.27000000000001023,Relatif stabil,0.0,0.0,0.0,Seimbang,Seimbang,Seimbang,Tetap,Tetap
+32.76,Kota Depok,Jawa Barat,32,1.5049999999999955,0.6950000000000003,1.3399999999999963,-0.16499999999999915,Relatif stabil,0.0,0.0,0.0,Sanitasi,Seimbang,Seimbang,Tetap,Bergeser
+32.77,Kota Cimahi,Jawa Barat,32,13.134999999999998,11.980000000000004,10.75,-2.384999999999998,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+32.78,Kota Tasikmalaya,Jawa Barat,32,23.955,26.525,22.849999999999998,-1.1050000000000004,Relatif stabil,1.0,1.0,0.0,Sanitasi,Sanitasi,Sanitasi,Membaik (turun klaster),Tetap
+32.79,Kota Banjar,Jawa Barat,32,8.299999999999997,5.980000000000004,5.090000000000003,-3.2099999999999937,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+33.01,Kabupaten Cilacap,Jawa Tengah,33,15.435000000000002,11.71,8.540000000000006,-6.894999999999996,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+33.02,Kabupaten Banyumas,Jawa Tengah,33,11.715000000000003,11.21,11.590000000000003,-0.125,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+33.03,Kabupaten Purbalingga,Jawa Tengah,33,19.995000000000005,14.875,15.485,-4.510000000000005,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+33.04,Kabupaten Banjarnegara,Jawa Tengah,33,33.175,27.925,28.865000000000002,-4.309999999999995,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+33.05,Kabupaten Kebumen,Jawa Tengah,33,9.489999999999995,9.639999999999993,7.604999999999997,-1.884999999999998,Relatif stabil,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+33.06,Kabupaten Purworejo,Jawa Tengah,33,13.654999999999994,12.659999999999997,11.349999999999994,-2.3049999999999997,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+33.07,Kabupaten Wonosobo,Jawa Tengah,33,23.625,20.475,22.990000000000002,-0.634999999999998,Relatif stabil,1.0,0.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+33.08,Kabupaten Magelang,Jawa Tengah,33,8.68,11.480000000000004,12.105000000000004,3.4250000000000043,Memburuk,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+33.09,Kabupaten Boyolali,Jawa Tengah,33,8.165,8.454999999999998,7.149999999999999,-1.0150000000000006,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+33.10,Kabupaten Klaten,Jawa Tengah,33,1.6600000000000037,1.3299999999999983,2.2749999999999986,0.6149999999999949,Relatif stabil,0.0,0.0,0.0,Sanitasi,Seimbang,Sanitasi,Tetap,Tetap
+33.11,Kabupaten Sukoharjo,Jawa Tengah,33,2.3049999999999997,1.884999999999998,2.585000000000001,0.28000000000000114,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+33.12,Kabupaten Wonogiri,Jawa Tengah,33,3.655000000000001,3.395000000000003,1.1550000000000011,-2.5,Membaik,0.0,0.0,0.0,Seimbang,Seimbang,Seimbang,Tetap,Tetap
+33.13,Kabupaten Karanganyar,Jawa Tengah,33,2.2449999999999974,0.9099999999999966,0.7049999999999983,-1.5399999999999991,Relatif stabil,0.0,0.0,0.0,Seimbang,Seimbang,Seimbang,Tetap,Tetap
+33.14,Kabupaten Sragen,Jawa Tengah,33,3.280000000000001,2.9200000000000017,1.4299999999999997,-1.8500000000000014,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+33.15,Kabupaten Grobogan,Jawa Tengah,33,13.665,9.485,9.670000000000002,-3.9949999999999974,Membaik,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+33.16,Kabupaten Blora,Jawa Tengah,33,7.869999999999997,6.085000000000001,7.315000000000005,-0.5549999999999926,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Seimbang,Tetap,Bergeser
+33.17,Kabupaten Rembang,Jawa Tengah,33,4.609999999999999,4.625,1.8350000000000009,-2.7749999999999986,Membaik,0.0,0.0,0.0,Seimbang,Seimbang,Sanitasi,Tetap,Bergeser
+33.18,Kabupaten Pati,Jawa Tengah,33,4.140000000000001,2.6750000000000043,4.200000000000003,0.060000000000002274,Relatif stabil,0.0,0.0,0.0,Seimbang,Seimbang,Sanitasi,Tetap,Bergeser
+33.19,Kabupaten Kudus,Jawa Tengah,33,6.6299999999999955,2.25,1.865000000000002,-4.7649999999999935,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+33.20,Kabupaten Jepara,Jawa Tengah,33,22.86,21.245000000000005,18.340000000000003,-4.519999999999996,Membaik,1.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Membaik (turun klaster),Tetap
+33.21,Kabupaten Demak,Jawa Tengah,33,7.07,4.440000000000005,4.119999999999997,-2.950000000000003,Membaik,0.0,0.0,0.0,Seimbang,Seimbang,Sanitasi,Tetap,Bergeser
+33.22,Kabupaten Semarang,Jawa Tengah,33,9.329999999999998,7.040000000000006,6.090000000000003,-3.239999999999995,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+33.23,Kabupaten Temanggung,Jawa Tengah,33,16.155,15.200000000000003,13.199999999999996,-2.9550000000000054,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+33.24,Kabupaten Kendal,Jawa Tengah,33,12.445,9.649999999999999,8.810000000000002,-3.634999999999998,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+33.25,Kabupaten Batang,Jawa Tengah,33,20.754999999999995,18.810000000000002,16.32,-4.434999999999995,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+33.26,Kabupaten Pekalongan,Jawa Tengah,33,10.439999999999998,10.240000000000002,8.814999999999998,-1.625,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+33.27,Kabupaten Pemalang,Jawa Tengah,33,10.794999999999995,10.650000000000006,11.619999999999997,0.8250000000000028,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+33.28,Kabupaten Tegal,Jawa Tengah,33,7.979999999999997,7.314999999999998,7.375,-0.6049999999999969,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+33.29,Kabupaten Brebes,Jawa Tengah,33,14.21,9.745000000000005,8.884999999999998,-5.325000000000003,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+33.71,Kota Magelang,Jawa Tengah,33,7.534999999999997,5.759999999999998,4.725000000000001,-2.809999999999995,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+33.72,Kota Surakarta,Jawa Tengah,33,5.435000000000002,7.605000000000004,5.994999999999997,0.5599999999999952,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+33.73,Kota Salatiga,Jawa Tengah,33,1.5700000000000003,2.3699999999999974,2.9450000000000003,1.375,Relatif stabil,0.0,0.0,0.0,Seimbang,Sanitasi,Sanitasi,Tetap,Bergeser
+33.74,Kota Semarang,Jawa Tengah,33,2.405000000000001,2.1499999999999986,1.1649999999999991,-1.240000000000002,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Seimbang,Tetap,Bergeser
+33.75,Kota Pekalongan,Jawa Tengah,33,5.215000000000003,5.675000000000004,6.034999999999997,0.8199999999999932,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+33.76,Kota Tegal,Jawa Tengah,33,2.9399999999999977,3.9299999999999997,2.9350000000000023,-0.0049999999999954525,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+34.01,Kabupaten Kulon Progo,Daerah Istimewa Yogyakarta,34,6.600000000000001,4.954999999999998,5.2450000000000045,-1.3549999999999969,Relatif stabil,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+34.02,Kabupaten Bantul,Daerah Istimewa Yogyakarta,34,3.2049999999999983,2.7900000000000063,3.520000000000003,0.31500000000000483,Relatif stabil,0.0,0.0,0.0,Seimbang,Seimbang,Sanitasi,Tetap,Bergeser
+34.03,Kabupaten Gunungkidul,Daerah Istimewa Yogyakarta,34,2.960000000000001,1.9500000000000028,2.1799999999999997,-0.7800000000000011,Relatif stabil,0.0,0.0,0.0,Sanitasi,Seimbang,Seimbang,Tetap,Bergeser
+34.04,Kabupaten Sleman,Daerah Istimewa Yogyakarta,34,3.3149999999999977,4.099999999999994,2.190000000000005,-1.124999999999993,Relatif stabil,0.0,0.0,0.0,Seimbang,Seimbang,Seimbang,Tetap,Tetap
+34.71,Kota Yogyakarta,Daerah Istimewa Yogyakarta,34,2.0700000000000003,1.8950000000000031,2.3699999999999974,0.29999999999999716,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+35.01,Kabupaten Pacitan,Jawa Timur,35,21.18,17.195,14.940000000000005,-6.239999999999995,Membaik,1.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Membaik (turun klaster),Tetap
+35.02,Kabupaten Ponorogo,Jawa Timur,35,7.894999999999996,5.930000000000007,4.814999999999998,-3.0799999999999983,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+35.03,Kabupaten Trenggalek,Jawa Timur,35,16.924999999999997,16.935000000000002,13.409999999999997,-3.5150000000000006,Membaik,0.0,0.0,0.0,Sanitasi,Air minum,Seimbang,Tetap,Bergeser
+35.04,Kabupaten Tulungagung,Jawa Timur,35,7.125,6.809999999999995,5.100000000000001,-2.0249999999999986,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+35.05,Kabupaten Blitar,Jawa Timur,35,10.545000000000002,7.590000000000003,6.465000000000003,-4.079999999999998,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+35.06,Kabupaten Kediri,Jawa Timur,35,7.935000000000002,4.170000000000002,5.790000000000006,-2.144999999999996,Membaik,0.0,0.0,0.0,Seimbang,Seimbang,Seimbang,Tetap,Tetap
+35.07,Kabupaten Malang,Jawa Timur,35,8.894999999999996,7.660000000000004,6.950000000000003,-1.9449999999999932,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+35.08,Kabupaten Lumajang,Jawa Timur,35,13.515,10.119999999999997,11.54,-1.9750000000000014,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+35.09,Kabupaten Jember,Jawa Timur,35,19.009999999999998,18.620000000000005,14.784999999999997,-4.225000000000001,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+35.10,Kabupaten Banyuwangi,Jawa Timur,35,9.965000000000003,8.36,6.765000000000001,-3.200000000000003,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+35.11,Kabupaten Bondowoso,Jawa Timur,35,24.08,20.679999999999996,18.564999999999998,-5.515000000000001,Membaik,1.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Membaik (turun klaster),Tetap
+35.12,Kabupaten Situbondo,Jawa Timur,35,21.59,21.085,18.265,-3.3249999999999993,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+35.13,Kabupaten Probolinggo,Jawa Timur,35,18.064999999999998,18.354999999999997,14.215000000000003,-3.8499999999999943,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+35.14,Kabupaten Pasuruan,Jawa Timur,35,7.835000000000001,7.509999999999998,6.690000000000005,-1.144999999999996,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+35.15,Kabupaten Sidoarjo,Jawa Timur,35,4.045000000000002,1.990000000000002,1.615000000000002,-2.4299999999999997,Membaik,0.0,0.0,0.0,Sanitasi,Seimbang,Seimbang,Tetap,Bergeser
+35.16,Kabupaten Mojokerto,Jawa Timur,35,5.859999999999999,5.700000000000003,5.060000000000002,-0.7999999999999972,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+35.17,Kabupaten Jombang,Jawa Timur,35,3.9649999999999963,2.5549999999999997,1.5400000000000063,-2.42499999999999,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+35.18,Kabupaten Nganjuk,Jawa Timur,35,6.655000000000001,4.665000000000006,3.8000000000000043,-2.854999999999997,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+35.19,Kabupaten Madiun,Jawa Timur,35,5.810000000000002,5.490000000000002,4.75,-1.0600000000000023,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+35.20,Kabupaten Magetan,Jawa Timur,35,3.7449999999999974,5.725000000000001,4.68,0.9350000000000023,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+35.21,Kabupaten Ngawi,Jawa Timur,35,8.534999999999997,9.970000000000006,8.085,-0.44999999999999574,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+35.22,Kabupaten Bojonegoro,Jawa Timur,35,4.890000000000001,3.719999999999999,3.1950000000000003,-1.6950000000000003,Relatif stabil,0.0,0.0,0.0,Sanitasi,Seimbang,Sanitasi,Tetap,Tetap
+35.23,Kabupaten Tuban,Jawa Timur,35,9.825000000000003,8.96,5.040000000000006,-4.784999999999997,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+35.24,Kabupaten Lamongan,Jawa Timur,35,12.869999999999997,9.760000000000005,9.879999999999995,-2.990000000000002,Membaik,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+35.25,Kabupaten Gresik,Jawa Timur,35,6.229999999999997,4.564999999999998,3.269999999999996,-2.960000000000001,Membaik,0.0,0.0,0.0,Air minum,Sanitasi,Seimbang,Tetap,Bergeser
+35.26,Kabupaten Bangkalan,Jawa Timur,35,26.700000000000003,25.845,16.35,-10.350000000000001,Membaik,1.0,1.0,0.0,Sanitasi,Sanitasi,Sanitasi,Membaik (turun klaster),Tetap
+35.27,Kabupaten Sampang,Jawa Timur,35,11.424999999999997,7.550000000000004,7.164999999999999,-4.259999999999998,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+35.28,Kabupaten Pamekasan,Jawa Timur,35,15.495000000000005,15.04,13.120000000000005,-2.375,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+35.29,Kabupaten Sumenep,Jawa Timur,35,15.82,13.64,9.824999999999996,-5.9950000000000045,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+35.71,Kota Kediri,Jawa Timur,35,1.9950000000000045,2.4399999999999977,0.9050000000000011,-1.0900000000000034,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Seimbang,Tetap,Bergeser
+35.72,Kota Blitar,Jawa Timur,35,2.4949999999999974,2.2349999999999994,2.0350000000000037,-0.45999999999999375,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Seimbang,Tetap,Bergeser
+35.73,Kota Malang,Jawa Timur,35,7.289999999999999,6.339999999999996,5.329999999999998,-1.9600000000000009,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+35.74,Kota Probolinggo,Jawa Timur,35,5.865000000000002,4.204999999999998,3.5500000000000043,-2.3149999999999977,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+35.75,Kota Pasuruan,Jawa Timur,35,4.445,2.270000000000003,4.414999999999999,-0.030000000000001137,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+35.76,Kota Mojokerto,Jawa Timur,35,1.7849999999999966,0.8350000000000009,0.6299999999999955,-1.1550000000000011,Relatif stabil,0.0,0.0,0.0,Sanitasi,Seimbang,Seimbang,Tetap,Bergeser
+35.77,Kota Madiun,Jawa Timur,35,1.3599999999999994,2.405000000000001,1.355000000000004,-0.0049999999999954525,Relatif stabil,0.0,0.0,0.0,Seimbang,Sanitasi,Seimbang,Tetap,Tetap
+35.78,Kota Surabaya,Jawa Timur,35,2.019999999999996,1.1550000000000011,0.09499999999999886,-1.9249999999999972,Relatif stabil,0.0,0.0,0.0,Seimbang,Sanitasi,Seimbang,Tetap,Tetap
+35.79,Kota Batu,Jawa Timur,35,2.8900000000000006,2.6700000000000017,1.9950000000000045,-0.894999999999996,Relatif stabil,0.0,0.0,0.0,Sanitasi,Seimbang,Sanitasi,Tetap,Tetap
+36.01,Kabupaten Pandeglang,Banten,36,29.905,28.915,26.615,-3.2900000000000027,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+36.02,Kabupaten Lebak,Banten,36,27.765,25.924999999999997,16.490000000000002,-11.274999999999999,Membaik,1.0,1.0,0.0,Sanitasi,Sanitasi,Sanitasi,Membaik (turun klaster),Tetap
+36.03,Kabupaten Tangerang,Banten,36,7.615000000000002,6.414999999999999,4.449999999999996,-3.1650000000000063,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+36.04,Kabupaten Serang,Banten,36,10.655000000000001,9.969999999999999,9.854999999999997,-0.8000000000000043,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+36.71,Kota Tangerang,Banten,36,3.9649999999999963,2.5149999999999935,0.18500000000000227,-3.779999999999994,Membaik,0.0,0.0,0.0,Sanitasi,Seimbang,Seimbang,Tetap,Bergeser
+36.72,Kota Cilegon,Banten,36,2.2949999999999946,1.6450000000000031,1.3449999999999989,-0.9499999999999957,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Seimbang,Tetap,Bergeser
+36.73,Kota Serang,Banten,36,5.460000000000001,4.010000000000005,2.9350000000000023,-2.5249999999999986,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+36.74,Kota Tangerang Selatan,Banten,36,1.3999999999999986,1.144999999999996,0.779999999999994,-0.6200000000000045,Relatif stabil,0.0,0.0,0.0,Seimbang,Seimbang,Seimbang,Tetap,Tetap
+51.01,Kabupaten Jembrana,Bali,51,3.9650000000000034,4.365000000000002,4.43,0.4649999999999963,Relatif stabil,0.0,0.0,0.0,Seimbang,Seimbang,Air minum,Tetap,Bergeser
+51.02,Kabupaten Tabanan,Bali,51,3.0150000000000006,2.6850000000000023,2.424999999999997,-0.5900000000000034,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Seimbang,Tetap,Bergeser
+51.03,Kabupaten Badung,Bali,51,0.75,0.3500000000000014,0.0,-0.75,Relatif stabil,0.0,0.0,0.0,Seimbang,Seimbang,Seimbang,Tetap,Tetap
+51.04,Kabupaten Gianyar,Bali,51,0.5600000000000023,0.4650000000000034,0.8100000000000023,0.25,Relatif stabil,0.0,0.0,0.0,Seimbang,Seimbang,Seimbang,Tetap,Tetap
+51.05,Kabupaten Klungkung,Bali,51,1.8299999999999983,0.875,0.5700000000000003,-1.259999999999998,Relatif stabil,0.0,0.0,0.0,Seimbang,Seimbang,Seimbang,Tetap,Tetap
+51.06,Kabupaten Bangli,Bali,51,6.050000000000004,5.720000000000006,4.079999999999998,-1.970000000000006,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+51.07,Kabupaten Karangasem,Bali,51,4.725000000000001,4.594999999999999,2.549999999999997,-2.1750000000000043,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+51.08,Kabupaten Buleleng,Bali,51,6.760000000000005,5.924999999999997,2.980000000000004,-3.780000000000001,Membaik,0.0,0.0,0.0,Sanitasi,Seimbang,Sanitasi,Tetap,Tetap
+51.71,Kota Denpasar,Bali,51,0.11999999999999744,0.5150000000000006,0.14000000000000057,0.020000000000003126,Relatif stabil,0.0,0.0,0.0,Seimbang,Seimbang,Seimbang,Tetap,Tetap
+52.01,Kabupaten Lombok Barat,Nusa Tenggara Barat,52,14.125,12.729999999999997,14.009999999999998,-0.11500000000000199,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+52.02,Kabupaten Lombok Tengah,Nusa Tenggara Barat,52,11.779999999999994,10.015,9.589999999999996,-2.1899999999999977,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+52.03,Kabupaten Lombok Timur,Nusa Tenggara Barat,52,8.604999999999997,7.924999999999997,6.649999999999999,-1.9549999999999983,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+52.04,Kabupaten Sumbawa,Nusa Tenggara Barat,52,7.144999999999996,7.424999999999997,6.109999999999999,-1.0349999999999966,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+52.05,Kabupaten Dompu,Nusa Tenggara Barat,52,8.919999999999995,8.260000000000005,6.795000000000002,-2.124999999999993,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+52.06,Kabupaten Bima,Nusa Tenggara Barat,52,7.825000000000003,7.484999999999999,5.609999999999999,-2.2150000000000034,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+52.07,Kabupaten Sumbawa Barat,Nusa Tenggara Barat,52,2.085000000000001,3.5899999999999963,3.315000000000005,1.230000000000004,Relatif stabil,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+52.08,Kabupaten Lombok Utara,Nusa Tenggara Barat,52,12.064999999999998,9.550000000000004,6.969999999999999,-5.094999999999999,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+52.71,Kota Mataram,Nusa Tenggara Barat,52,5.425000000000004,5.755000000000003,4.065000000000005,-1.3599999999999994,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+52.72,Kota Bima,Nusa Tenggara Barat,52,4.259999999999998,3.4000000000000057,4.079999999999998,-0.17999999999999972,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+53.01,Kabupaten Kupang,Nusa Tenggara Timur,53,17.994999999999997,18.25,16.129999999999995,-1.865000000000002,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+53.02,Kabupaten Timor Tengah Selatan,Nusa Tenggara Timur,53,29.314999999999998,26.9,28.590000000000003,-0.7249999999999943,Relatif stabil,1.0,1.0,1.0,Sanitasi,Sanitasi,Seimbang,Tetap,Bergeser
+53.03,Kabupaten Timor Tengah Utara,Nusa Tenggara Timur,53,15.365000000000002,13.324999999999996,10.600000000000001,-4.765000000000001,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+53.04,Kabupaten Belu,Nusa Tenggara Timur,53,14.045000000000002,13.93,12.865000000000002,-1.1799999999999997,Relatif stabil,0.0,0.0,0.0,Sanitasi,Seimbang,Seimbang,Tetap,Bergeser
+53.05,Kabupaten Alor,Nusa Tenggara Timur,53,14.665000000000006,13.445,9.935000000000002,-4.730000000000004,Membaik,0.0,0.0,0.0,Sanitasi,Seimbang,Sanitasi,Tetap,Tetap
+53.06,Kabupaten Flores Timur,Nusa Tenggara Timur,53,4.960000000000001,1.6099999999999994,2.9450000000000003,-2.0150000000000006,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+53.07,Kabupaten Sikka,Nusa Tenggara Timur,53,12.020000000000003,10.350000000000001,9.265,-2.7550000000000026,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+53.08,Kabupaten Ende,Nusa Tenggara Timur,53,6.549999999999997,4.835000000000001,4.109999999999999,-2.4399999999999977,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+53.09,Kabupaten Ngada,Nusa Tenggara Timur,53,8.755000000000003,8.119999999999997,5.169999999999995,-3.585000000000008,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Seimbang,Tetap,Bergeser
+53.10,Kabupaten Manggarai,Nusa Tenggara Timur,53,20.665000000000003,19.099999999999994,19.93,-0.735000000000003,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+53.11,Kabupaten Sumba Timur,Nusa Tenggara Timur,53,33.9,30.405,23.745000000000005,-10.154999999999994,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+53.12,Kabupaten Sumba Barat,Nusa Tenggara Timur,53,27.155,27.62,25.900000000000002,-1.254999999999999,Relatif stabil,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+53.13,Kabupaten Lembata,Nusa Tenggara Timur,53,7.494999999999997,7.335000000000001,5.954999999999998,-1.5399999999999991,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+53.14,Kabupaten Rote Ndao,Nusa Tenggara Timur,53,15.405000000000001,16.18,12.314999999999998,-3.0900000000000034,Membaik,0.0,0.0,0.0,Seimbang,Air minum,Seimbang,Tetap,Tetap
+53.15,Kabupaten Manggarai Barat,Nusa Tenggara Timur,53,15.545000000000002,14.125,10.134999999999998,-5.410000000000004,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+53.16,Kabupaten Nagekeo,Nusa Tenggara Timur,53,12.774999999999999,11.510000000000005,6.340000000000003,-6.434999999999995,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Seimbang,Tetap,Bergeser
+53.17,Kabupaten Sumba Tengah,Nusa Tenggara Timur,53,47.56,43.95,36.254999999999995,-11.305000000000007,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+53.18,Kabupaten Sumba Barat Daya,Nusa Tenggara Timur,53,33.265,30.639999999999997,25.455000000000002,-7.809999999999999,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+53.19,Kabupaten Manggarai Timur,Nusa Tenggara Timur,53,30.385,28.034999999999997,25.305,-5.080000000000002,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+53.20,Kabupaten Sabu Raijua,Nusa Tenggara Timur,53,26.275000000000006,21.769999999999996,17.765,-8.510000000000005,Membaik,1.0,1.0,0.0,Air minum,Air minum,Air minum,Membaik (turun klaster),Tetap
+53.21,Kabupaten Malaka,Nusa Tenggara Timur,53,18.060000000000002,17.659999999999997,15.259999999999998,-2.8000000000000043,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+53.71,Kota Kupang,Nusa Tenggara Timur,53,5.634999999999998,7.314999999999998,4.25,-1.384999999999998,Relatif stabil,0.0,0.0,0.0,Sanitasi,Seimbang,Sanitasi,Tetap,Tetap
+61.01,Kabupaten Sambas,Kalimantan Barat,61,6.810000000000002,5.469999999999999,4.265000000000001,-2.5450000000000017,Membaik,0.0,0.0,0.0,Sanitasi,Seimbang,Sanitasi,Tetap,Tetap
+61.02,Kabupaten Mempawah,Kalimantan Barat,61,15.46,14.505000000000003,9.479999999999997,-5.980000000000004,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Seimbang,Tetap,Bergeser
+61.03,Kabupaten Sanggau,Kalimantan Barat,61,25.285000000000004,21.885000000000005,17.025,-8.260000000000005,Membaik,1.0,1.0,0.0,Sanitasi,Sanitasi,Sanitasi,Membaik (turun klaster),Tetap
+61.04,Kabupaten Ketapang,Kalimantan Barat,61,26.464999999999996,23.310000000000002,17.595,-8.869999999999997,Membaik,1.0,1.0,0.0,Air minum,Air minum,Air minum,Membaik (turun klaster),Tetap
+61.05,Kabupaten Sintang,Kalimantan Barat,61,23.365000000000002,23.365000000000002,22.254999999999995,-1.1100000000000065,Relatif stabil,1.0,1.0,1.0,Air minum,Air minum,Air minum,Tetap,Tetap
+61.06,Kabupaten Kapuas Hulu,Kalimantan Barat,61,30.625,29.155,19.655,-10.969999999999999,Membaik,1.0,1.0,0.0,Seimbang,Air minum,Air minum,Membaik (turun klaster),Bergeser
+61.07,Kabupaten Bengkayang,Kalimantan Barat,61,15.659999999999997,14.61,11.549999999999997,-4.109999999999999,Membaik,0.0,0.0,0.0,Seimbang,Sanitasi,Seimbang,Tetap,Tetap
+61.08,Kabupaten Landak,Kalimantan Barat,61,32.325,31.04,25.115000000000002,-7.210000000000001,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Air minum,Tetap,Bergeser
+61.09,Kabupaten Sekadau,Kalimantan Barat,61,33.84,33.595,24.784999999999997,-9.055000000000007,Membaik,1.0,1.0,1.0,Air minum,Air minum,Air minum,Tetap,Tetap
+61.10,Kabupaten Melawi,Kalimantan Barat,61,40.865,38.69,33.875,-6.990000000000002,Membaik,1.0,1.0,1.0,Air minum,Air minum,Air minum,Tetap,Tetap
+61.11,Kabupaten Kayong Utara,Kalimantan Barat,61,15.39,14.369999999999997,7.0,-8.39,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+61.12,Kabupaten Kubu Raya,Kalimantan Barat,61,13.884999999999998,14.61,7.450000000000003,-6.434999999999995,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+61.71,Kota Pontianak,Kalimantan Barat,61,1.5549999999999997,2.479999999999997,1.6649999999999991,0.10999999999999943,Relatif stabil,0.0,0.0,0.0,Seimbang,Sanitasi,Seimbang,Tetap,Tetap
+61.72,Kota Singkawang,Kalimantan Barat,61,10.875,9.405000000000001,5.630000000000003,-5.244999999999997,Membaik,0.0,0.0,0.0,Seimbang,Sanitasi,Air minum,Tetap,Bergeser
+62.01,Kabupaten Kotawaringin Barat,Kalimantan Tengah,62,7.050000000000004,9.549999999999997,8.464999999999996,1.414999999999992,Relatif stabil,0.0,0.0,0.0,Seimbang,Air minum,Air minum,Tetap,Bergeser
+62.02,Kabupaten Kotawaringin Timur,Kalimantan Tengah,62,21.950000000000003,20.369999999999997,17.509999999999998,-4.440000000000005,Membaik,1.0,0.0,0.0,Sanitasi,Sanitasi,Seimbang,Membaik (turun klaster),Bergeser
+62.03,Kabupaten Kapuas,Kalimantan Tengah,62,37.650000000000006,34.775,28.439999999999998,-9.210000000000008,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+62.04,Kabupaten Barito Selatan,Kalimantan Tengah,62,38.975,37.91,33.75,-5.225000000000001,Membaik,1.0,1.0,1.0,Air minum,Air minum,Air minum,Tetap,Tetap
+62.05,Kabupaten Barito Utara,Kalimantan Tengah,62,26.445,25.67,20.384999999999998,-6.060000000000002,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Air minum,Tetap,Bergeser
+62.06,Kabupaten Katingan,Kalimantan Tengah,62,20.725,18.75,11.780000000000001,-8.945,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Seimbang,Tetap,Bergeser
+62.07,Kabupaten Seruyan,Kalimantan Tengah,62,28.864999999999995,24.840000000000003,23.645000000000003,-5.219999999999992,Membaik,1.0,1.0,1.0,Air minum,Air minum,Seimbang,Tetap,Bergeser
+62.08,Kabupaten Sukamara,Kalimantan Tengah,62,17.244999999999997,14.659999999999997,8.309999999999995,-8.935000000000002,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+62.09,Kabupaten Lamandau,Kalimantan Tengah,62,21.79,25.159999999999997,17.870000000000005,-3.9199999999999946,Membaik,1.0,1.0,0.0,Seimbang,Air minum,Air minum,Membaik (turun klaster),Bergeser
+62.10,Kabupaten Gunung Mas,Kalimantan Tengah,62,26.53,25.340000000000003,28.495,1.9649999999999999,Relatif stabil,1.0,1.0,1.0,Air minum,Air minum,Air minum,Tetap,Tetap
+62.11,Kabupaten Pulang Pisau,Kalimantan Tengah,62,24.410000000000004,23.54,21.635000000000005,-2.7749999999999986,Membaik,1.0,1.0,0.0,Sanitasi,Sanitasi,Sanitasi,Membaik (turun klaster),Tetap
+62.12,Kabupaten Murung Raya,Kalimantan Tengah,62,38.995000000000005,37.805,26.54,-12.455000000000005,Membaik,1.0,1.0,1.0,Air minum,Air minum,Air minum,Tetap,Tetap
+62.13,Kabupaten Barito Timur,Kalimantan Tengah,62,21.279999999999994,17.900000000000006,16.64,-4.6399999999999935,Membaik,1.0,0.0,0.0,Air minum,Air minum,Air minum,Membaik (turun klaster),Tetap
+62.71,Kota Palangkaraya,Kalimantan Tengah,62,3.8999999999999986,4.290000000000006,2.5050000000000026,-1.394999999999996,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+63.01,Kabupaten Tanah Laut,Kalimantan Selatan,63,28.339999999999996,26.669999999999995,21.254999999999995,-7.085000000000001,Membaik,1.0,1.0,1.0,Air minum,Seimbang,Seimbang,Tetap,Bergeser
+63.02,Kabupaten Kotabaru,Kalimantan Selatan,63,30.880000000000003,27.689999999999998,24.634999999999998,-6.2450000000000045,Membaik,1.0,1.0,1.0,Air minum,Seimbang,Air minum,Tetap,Tetap
+63.03,Kabupaten Banjar,Kalimantan Selatan,63,22.815000000000005,23.964999999999996,24.840000000000003,2.0249999999999986,Memburuk,1.0,1.0,1.0,Air minum,Air minum,Air minum,Tetap,Tetap
+63.04,Kabupaten Barito Kuala,Kalimantan Selatan,63,42.585,42.33,39.7,-2.884999999999998,Membaik,1.0,1.0,1.0,Seimbang,Seimbang,Air minum,Tetap,Bergeser
+63.05,Kabupaten Tapin,Kalimantan Selatan,63,18.975,17.674999999999997,15.89,-3.085000000000001,Membaik,0.0,0.0,0.0,Seimbang,Sanitasi,Air minum,Tetap,Bergeser
+63.06,Kabupaten Hulu Sungai Selatan,Kalimantan Selatan,63,23.990000000000002,22.83,19.455,-4.535000000000004,Membaik,1.0,1.0,0.0,Air minum,Air minum,Air minum,Membaik (turun klaster),Tetap
+63.07,Kabupaten Hulu Sungai Tengah,Kalimantan Selatan,63,14.600000000000001,13.599999999999994,11.794999999999995,-2.805000000000007,Membaik,0.0,0.0,0.0,Sanitasi,Seimbang,Air minum,Tetap,Bergeser
+63.08,Kabupaten Hulu Sungai Utara,Kalimantan Selatan,63,12.604999999999997,8.155000000000001,10.035000000000004,-2.569999999999993,Membaik,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+63.09,Kabupaten Tabalong,Kalimantan Selatan,63,15.0,14.580000000000005,10.085,-4.914999999999999,Membaik,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+63.10,Kabupaten Tanah Bumbu,Kalimantan Selatan,63,22.575,21.604999999999997,20.129999999999995,-2.445000000000004,Membaik,1.0,1.0,1.0,Air minum,Air minum,Air minum,Tetap,Tetap
+63.11,Kabupaten Balangan,Kalimantan Selatan,63,7.57,9.594999999999999,7.594999999999999,0.02499999999999858,Relatif stabil,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+63.71,Kota Banjarmasin,Kalimantan Selatan,63,6.260000000000005,6.454999999999998,5.045000000000002,-1.2150000000000034,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+63.72,Kota Banjarbaru,Kalimantan Selatan,63,18.9,17.199999999999996,12.805,-6.094999999999999,Membaik,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+64.01,Kabupaten Paser,Kalimantan Timur,64,21.79,20.869999999999997,17.58,-4.210000000000001,Membaik,1.0,1.0,0.0,Air minum,Air minum,Air minum,Membaik (turun klaster),Tetap
+64.02,Kabupaten Kutai Kartanegara,Kalimantan Timur,64,13.219999999999999,12.0,14.880000000000003,1.6600000000000037,Relatif stabil,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+64.03,Kabupaten Berau,Kalimantan Timur,64,9.329999999999998,10.394999999999996,8.865000000000002,-0.4649999999999963,Relatif stabil,0.0,0.0,0.0,Air minum,Seimbang,Seimbang,Tetap,Bergeser
+64.07,Kabupaten Kutai Barat,Kalimantan Timur,64,12.459999999999994,9.899999999999999,8.455000000000005,-4.004999999999988,Membaik,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+64.08,Kabupaten Kutai Timur,Kalimantan Timur,64,18.755000000000003,18.455,16.134999999999998,-2.6200000000000045,Membaik,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+64.09,Kabupaten Penajam Paser Utara,Kalimantan Timur,64,15.295000000000002,13.530000000000001,10.519999999999996,-4.775000000000006,Membaik,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+64.11,Kabupaten Mahakam Ulu,Kalimantan Timur,64,32.785,35.875,38.379999999999995,5.594999999999999,Memburuk,1.0,1.0,1.0,Air minum,Air minum,Air minum,Tetap,Tetap
+64.71,Kota Balikpapan,Kalimantan Timur,64,3.7749999999999986,2.1099999999999994,2.5549999999999997,-1.2199999999999989,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+64.72,Kota Samarinda,Kalimantan Timur,64,3.8999999999999986,3.8500000000000014,3.7650000000000006,-0.134999999999998,Relatif stabil,0.0,0.0,0.0,Seimbang,Sanitasi,Air minum,Tetap,Bergeser
+64.74,Kota Bontang,Kalimantan Timur,64,5.835000000000001,4.899999999999999,4.045000000000002,-1.7899999999999991,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+65.01,Kabupaten Bulungan,Kalimantan Utara,65,14.485,15.71,14.419999999999995,-0.06500000000000483,Relatif stabil,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+65.02,Kabupaten Malinau,Kalimantan Utara,65,18.6,19.055,12.010000000000005,-6.589999999999996,Membaik,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+65.03,Kabupaten Nunukan,Kalimantan Utara,65,16.129999999999995,15.225000000000001,13.830000000000005,-2.29999999999999,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+65.04,Kabupaten Tana Tidung,Kalimantan Utara,65,6.859999999999999,4.784999999999997,5.594999999999999,-1.2650000000000006,Relatif stabil,0.0,0.0,0.0,Sanitasi,Seimbang,Air minum,Tetap,Bergeser
+65.71,Kota Tarakan,Kalimantan Utara,65,7.760000000000005,8.064999999999998,7.984999999999999,0.22499999999999432,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+71.01,Kabupaten Bolaang Mongondow,Sulawesi Utara,71,15.560000000000002,15.415,16.409999999999997,0.8499999999999943,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+71.02,Kabupaten Minahasa,Sulawesi Utara,71,9.32,9.564999999999998,6.884999999999998,-2.4350000000000023,Membaik,0.0,0.0,0.0,Seimbang,Sanitasi,Sanitasi,Tetap,Bergeser
+71.03,Kabupaten Kepulauan Sangihe,Sulawesi Utara,71,12.839999999999996,12.68,10.305,-2.5349999999999966,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+71.04,Kabupaten Kepulauan Talaud,Sulawesi Utara,71,10.68,7.140000000000001,4.894999999999996,-5.785000000000004,Membaik,0.0,0.0,0.0,Air minum,Seimbang,Seimbang,Tetap,Bergeser
+71.05,Kabupaten Minahasa Selatan,Sulawesi Utara,71,8.704999999999998,6.795000000000002,7.295000000000002,-1.4099999999999966,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Seimbang,Tetap,Bergeser
+71.06,Kabupaten Minahasa Utara,Sulawesi Utara,71,9.64,7.994999999999997,8.600000000000001,-1.0399999999999991,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+71.07,Kabupaten Minahasa Tenggara,Sulawesi Utara,71,10.725000000000001,6.734999999999999,8.519999999999996,-2.2050000000000054,Membaik,0.0,0.0,0.0,Seimbang,Seimbang,Sanitasi,Tetap,Bergeser
+71.08,Kabupaten Bolaang Mongondow Utara,Sulawesi Utara,71,18.375,18.380000000000003,15.714999999999996,-2.6600000000000037,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+71.09,Kabupaten Kep. Siau Tagulandang Biaro,Sulawesi Utara,71,2.479999999999997,3.049999999999997,4.965000000000003,2.4850000000000065,Memburuk,0.0,0.0,0.0,Seimbang,Seimbang,Air minum,Tetap,Bergeser
+71.10,Kabupaten Bolaang Mongondow Timur,Sulawesi Utara,71,15.754999999999995,15.910000000000004,14.625,-1.1299999999999955,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+71.11,Kabupaten Bolaang Mongondow Selatan,Sulawesi Utara,71,20.815000000000005,18.799999999999997,16.824999999999996,-3.990000000000009,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+71.71,Kota Manado,Sulawesi Utara,71,6.339999999999996,4.990000000000002,6.7350000000000065,0.39500000000001023,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+71.72,Kota Bitung,Sulawesi Utara,71,5.285000000000004,6.479999999999997,4.2450000000000045,-1.0399999999999991,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+71.73,Kota Tomohon,Sulawesi Utara,71,4.1299999999999955,2.950000000000003,3.950000000000003,-0.1799999999999926,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+71.74,Kota Kotamobagu,Sulawesi Utara,71,13.670000000000002,14.239999999999995,12.245000000000005,-1.4249999999999972,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+72.01,Kabupaten Banggai,Sulawesi Tengah,72,12.515,12.919999999999995,11.225000000000001,-1.2899999999999991,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+72.02,Kabupaten Poso,Sulawesi Tengah,72,7.344999999999999,6.369999999999997,6.724999999999994,-0.6200000000000045,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+72.03,Kabupaten Donggala,Sulawesi Tengah,72,24.165,22.725,20.485,-3.6799999999999997,Membaik,1.0,1.0,0.0,Sanitasi,Sanitasi,Sanitasi,Membaik (turun klaster),Tetap
+72.04,Kabupaten Toli-Toli,Sulawesi Tengah,72,30.939999999999998,29.775,29.325000000000003,-1.6149999999999949,Relatif stabil,1.0,1.0,1.0,Sanitasi,Sanitasi,Seimbang,Tetap,Bergeser
+72.05,Kabupaten Buol,Sulawesi Tengah,72,21.085,21.435000000000002,22.72,1.634999999999998,Relatif stabil,0.0,1.0,1.0,Sanitasi,Sanitasi,Air minum,Memburuk (naik klaster),Bergeser
+72.06,Kabupaten Morowali,Sulawesi Tengah,72,18.160000000000004,17.96,14.329999999999998,-3.8300000000000054,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+72.07,Kabupaten Banggai Kepulauan,Sulawesi Tengah,72,12.545000000000002,12.350000000000001,14.375,1.8299999999999983,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+72.08,Kabupaten Parigi Moutong,Sulawesi Tengah,72,26.405,24.585,22.305,-4.100000000000001,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+72.09,Kabupaten Tojo Una Una,Sulawesi Tengah,72,19.145000000000003,16.950000000000003,14.870000000000005,-4.274999999999999,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+72.10,Kabupaten Sigi,Sulawesi Tengah,72,27.189999999999998,24.729999999999997,22.095000000000006,-5.094999999999992,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Air minum,Tetap,Bergeser
+72.11,Kabupaten Banggai Laut,Sulawesi Tengah,72,24.225,22.634999999999998,20.485,-3.740000000000002,Membaik,1.0,1.0,0.0,Sanitasi,Sanitasi,Sanitasi,Membaik (turun klaster),Tetap
+72.12,Kabupaten Morowali Utara,Sulawesi Tengah,72,15.96,12.75,11.969999999999999,-3.990000000000002,Membaik,0.0,0.0,0.0,Air minum,Air minum,Sanitasi,Tetap,Bergeser
+72.71,Kota Palu,Sulawesi Tengah,72,7.979999999999997,5.630000000000003,7.5049999999999955,-0.4750000000000014,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+73.01,Kabupaten Kepulauan Selayar,Sulawesi Selatan,73,10.0,7.689999999999998,7.195,-2.8049999999999997,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+73.02,Kabupaten Bulukumba,Sulawesi Selatan,73,13.535000000000004,12.285000000000004,10.21,-3.325000000000003,Membaik,0.0,0.0,0.0,Seimbang,Seimbang,Seimbang,Tetap,Tetap
+73.03,Kabupaten Bantaeng,Sulawesi Selatan,73,13.330000000000005,12.520000000000003,11.340000000000003,-1.990000000000002,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+73.04,Kabupaten Jeneponto,Sulawesi Selatan,73,9.704999999999998,7.684999999999995,6.059999999999995,-3.645000000000003,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+73.05,Kabupaten Takalar,Sulawesi Selatan,73,2.530000000000001,2.7049999999999983,1.9949999999999974,-0.5350000000000037,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Seimbang,Tetap,Bergeser
+73.06,Kabupaten Gowa,Sulawesi Selatan,73,3.8999999999999986,3.3500000000000014,1.2800000000000011,-2.6199999999999974,Membaik,0.0,0.0,0.0,Seimbang,Air minum,Seimbang,Tetap,Tetap
+73.07,Kabupaten Sinjai,Sulawesi Selatan,73,10.959999999999994,11.585,9.93,-1.029999999999994,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Seimbang,Tetap,Bergeser
+73.08,Kabupaten Bone,Sulawesi Selatan,73,5.030000000000001,5.329999999999998,4.840000000000003,-0.18999999999999773,Relatif stabil,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+73.09,Kabupaten Maros,Sulawesi Selatan,73,5.905000000000001,6.989999999999995,5.100000000000001,-0.8049999999999997,Relatif stabil,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+73.10,Kabupaten Pangkajene dan Kepulauan,Sulawesi Selatan,73,10.100000000000001,5.210000000000001,7.780000000000001,-2.3200000000000003,Membaik,0.0,0.0,0.0,Sanitasi,Seimbang,Seimbang,Tetap,Bergeser
+73.11,Kabupaten Barru,Sulawesi Selatan,73,2.4649999999999963,2.7650000000000006,1.8799999999999955,-0.5850000000000009,Relatif stabil,0.0,0.0,0.0,Air minum,Sanitasi,Seimbang,Tetap,Bergeser
+73.12,Kabupaten Soppeng,Sulawesi Selatan,73,3.9849999999999994,4.734999999999999,3.8200000000000003,-0.16499999999999915,Relatif stabil,0.0,0.0,0.0,Seimbang,Seimbang,Sanitasi,Tetap,Bergeser
+73.13,Kabupaten Wajo,Sulawesi Selatan,73,5.740000000000002,6.339999999999996,5.664999999999999,-0.07500000000000284,Relatif stabil,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+73.14,Kabupaten Sidenreng Rappang,Sulawesi Selatan,73,3.5700000000000003,2.450000000000003,1.3649999999999949,-2.2050000000000054,Membaik,0.0,0.0,0.0,Sanitasi,Seimbang,Seimbang,Tetap,Bergeser
+73.15,Kabupaten Pinrang,Sulawesi Selatan,73,7.520000000000003,8.395000000000003,7.600000000000001,0.0799999999999983,Relatif stabil,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+73.16,Kabupaten Enrekang,Sulawesi Selatan,73,8.899999999999999,10.015,7.310000000000002,-1.5899999999999963,Relatif stabil,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+73.17,Kabupaten Luwu,Sulawesi Selatan,73,11.165,12.520000000000003,9.204999999999998,-1.9600000000000009,Relatif stabil,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+73.18,Kabupaten Tana Toraja,Sulawesi Selatan,73,24.125,21.380000000000003,19.699999999999996,-4.425000000000004,Membaik,1.0,1.0,1.0,Air minum,Air minum,Air minum,Tetap,Tetap
+73.22,Kabupaten Luwu Utara,Sulawesi Selatan,73,8.155000000000001,7.369999999999997,6.265000000000001,-1.8900000000000006,Relatif stabil,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+73.24,Kabupaten Luwu Timur,Sulawesi Selatan,73,8.884999999999998,11.04,11.185000000000002,2.3000000000000043,Memburuk,0.0,0.0,0.0,Air minum,Seimbang,Air minum,Tetap,Tetap
+73.26,Kabupaten Toraja Utara,Sulawesi Selatan,73,20.82,18.4,19.665,-1.1550000000000011,Relatif stabil,1.0,0.0,1.0,Air minum,Air minum,Air minum,Tetap,Tetap
+73.71,Kota Makassar,Sulawesi Selatan,73,1.8500000000000014,3.7550000000000026,4.484999999999999,2.634999999999998,Memburuk,0.0,0.0,0.0,Seimbang,Sanitasi,Sanitasi,Tetap,Bergeser
+73.72,Kota Parepare,Sulawesi Selatan,73,1.4450000000000003,1.884999999999998,1.0049999999999955,-0.44000000000000483,Relatif stabil,0.0,0.0,0.0,Seimbang,Sanitasi,Seimbang,Tetap,Tetap
+73.73,Kota Palopo,Sulawesi Selatan,73,2.519999999999996,2.085000000000001,3.8300000000000054,1.3100000000000094,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Seimbang,Tetap,Bergeser
+74.01,Kabupaten Kolaka,Sulawesi Tenggara,74,5.289999999999999,6.149999999999999,6.619999999999997,1.3299999999999983,Relatif stabil,0.0,0.0,0.0,Sanitasi,Seimbang,Air minum,Tetap,Bergeser
+74.02,Kabupaten Konawe,Sulawesi Tenggara,74,10.850000000000001,11.384999999999998,9.689999999999998,-1.1600000000000037,Relatif stabil,0.0,0.0,0.0,Air minum,Air minum,Seimbang,Tetap,Bergeser
+74.03,Kabupaten Muna,Sulawesi Tenggara,74,10.019999999999996,8.510000000000005,9.184999999999995,-0.8350000000000009,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+74.04,Kabupaten Buton,Sulawesi Tenggara,74,10.765,10.785000000000004,8.599999999999994,-2.1650000000000063,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+74.05,Kabupaten Konawe Selatan,Sulawesi Tenggara,74,8.255000000000003,7.365000000000002,5.885000000000005,-2.3699999999999974,Membaik,0.0,0.0,0.0,Seimbang,Seimbang,Seimbang,Tetap,Tetap
+74.06,Kabupaten Bombana,Sulawesi Tenggara,74,7.175000000000004,7.825000000000003,6.469999999999999,-0.7050000000000054,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+74.07,Kabupaten Wakatobi,Sulawesi Tenggara,74,8.979999999999997,6.884999999999998,6.454999999999998,-2.5249999999999986,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+74.08,Kabupaten Kolaka Utara,Sulawesi Tenggara,74,7.924999999999997,6.770000000000003,5.695,-2.229999999999997,Membaik,0.0,0.0,0.0,Seimbang,Seimbang,Seimbang,Tetap,Tetap
+74.09,Kabupaten Konawe Utara,Sulawesi Tenggara,74,14.68,14.774999999999999,12.975000000000001,-1.7049999999999983,Relatif stabil,0.0,0.0,0.0,Sanitasi,Seimbang,Air minum,Tetap,Bergeser
+74.10,Kabupaten Buton Utara,Sulawesi Tenggara,74,16.494999999999997,17.585,13.349999999999994,-3.145000000000003,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+74.11,Kabupaten Kolaka Timur,Sulawesi Tenggara,74,6.009999999999998,4.465000000000003,3.6200000000000045,-2.3899999999999935,Membaik,0.0,0.0,0.0,Seimbang,Seimbang,Air minum,Tetap,Bergeser
+74.12,Kabupaten Konawe Kepulauan,Sulawesi Tenggara,74,14.350000000000001,14.515,13.699999999999996,-0.6500000000000057,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+74.13,Kabupaten Muna Barat,Sulawesi Tenggara,74,16.055,14.940000000000005,11.18,-4.875,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+74.14,Kabupaten Buton Tengah,Sulawesi Tenggara,74,9.635000000000005,7.310000000000002,6.824999999999996,-2.8100000000000094,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+74.15,Kabupaten Buton Selatan,Sulawesi Tenggara,74,10.104999999999997,8.110000000000007,6.550000000000004,-3.5549999999999926,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+74.71,Kota Kendari,Sulawesi Tenggara,74,4.310000000000002,0.990000000000002,3.4499999999999957,-0.8600000000000065,Relatif stabil,0.0,0.0,0.0,Sanitasi,Seimbang,Seimbang,Tetap,Bergeser
+74.72,Kota Bau Bau,Sulawesi Tenggara,74,1.5100000000000051,1.7849999999999966,1.5350000000000037,0.02499999999999858,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+75.01,Kabupaten Gorontalo,Gorontalo,75,12.314999999999998,10.740000000000002,10.75,-1.5649999999999977,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+75.02,Kabupaten Boalemo,Gorontalo,75,17.340000000000003,15.759999999999998,15.04,-2.3000000000000043,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+75.03,Kabupaten Bone Bolango,Gorontalo,75,11.674999999999997,11.980000000000004,8.909999999999997,-2.7650000000000006,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+75.04,Kabupaten Pohuwato,Gorontalo,75,10.765,10.879999999999995,10.515,-0.25,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+75.05,Kabupaten Gorontalo Utara,Gorontalo,75,14.244999999999997,12.610000000000007,11.155000000000001,-3.0899999999999963,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+75.71,Kota Gorontalo,Gorontalo,75,2.8299999999999983,3.3699999999999974,3.2250000000000014,0.3950000000000031,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+76.01,Kabupaten Pasangkayu,Sulawesi Barat,76,15.090000000000003,14.545000000000002,15.415,0.32499999999999574,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Seimbang,Tetap,Bergeser
+76.02,Kabupaten Mamuju,Sulawesi Barat,76,17.809999999999995,17.090000000000003,13.954999999999998,-3.854999999999997,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Seimbang,Tetap,Bergeser
+76.03,Kabupaten Mamasa,Sulawesi Barat,76,51.21,47.865,36.27,-14.939999999999998,Membaik,1.0,1.0,1.0,Air minum,Air minum,Air minum,Tetap,Tetap
+76.04,Kabupaten Polewali Mandar,Sulawesi Barat,76,14.729999999999997,14.335,10.939999999999998,-3.789999999999999,Membaik,0.0,0.0,0.0,Seimbang,Air minum,Air minum,Tetap,Bergeser
+76.05,Kabupaten Majene,Sulawesi Barat,76,10.024999999999999,8.490000000000002,9.480000000000004,-0.5449999999999946,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+76.06,Kabupaten Mamuju Tengah,Sulawesi Barat,76,19.64,17.814999999999998,14.350000000000001,-5.289999999999999,Membaik,0.0,0.0,0.0,Air minum,Seimbang,Air minum,Tetap,Tetap
+81.01,Kabupaten Maluku Tengah,Maluku,81,12.485,12.5,11.39,-1.0949999999999989,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+81.02,Kabupaten Maluku Tenggara,Maluku,81,16.18,15.049999999999997,15.075000000000003,-1.1049999999999969,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+81.03,Kabupaten Kepulauan Tanimbar,Maluku,81,8.065000000000005,8.950000000000003,8.015,-0.05000000000000426,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+81.04,Kabupaten Buru,Maluku,81,18.245000000000005,16.925000000000004,12.11,-6.135000000000005,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+81.05,Kabupaten Seram Bagian Timur,Maluku,81,23.295,21.705,19.415,-3.8800000000000026,Membaik,1.0,1.0,0.0,Sanitasi,Sanitasi,Sanitasi,Membaik (turun klaster),Tetap
+81.06,Kabupaten Seram Bagian Barat,Maluku,81,20.775,16.619999999999997,17.595,-3.1799999999999997,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+81.07,Kabupaten Kepulauan Aru,Maluku,81,40.005,37.07000000000001,34.160000000000004,-5.844999999999999,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+81.08,Kabupaten Maluku Barat Daya,Maluku,81,10.630000000000003,8.615000000000002,7.149999999999999,-3.480000000000004,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+81.09,Kabupaten Buru Selatan,Maluku,81,25.525000000000002,24.674999999999997,23.065000000000005,-2.4599999999999973,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+81.71,Kota Ambon,Maluku,81,5.540000000000006,5.384999999999998,5.530000000000001,-0.010000000000005116,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Seimbang,Tetap,Bergeser
+81.72,Kota Tual,Maluku,81,7.730000000000004,12.314999999999998,10.885000000000005,3.155000000000001,Memburuk,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+82.01,Kabupaten Halmahera Barat,Maluku Utara,82,17.25,12.740000000000002,10.240000000000002,-7.009999999999998,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+82.02,Kabupaten Halmahera Tengah,Maluku Utara,82,16.92,13.985,8.86,-8.060000000000002,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+82.03,Kabupaten Halmahera Utara,Maluku Utara,82,20.335,20.155,20.705,0.36999999999999744,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+82.04,Kabupaten Halmahera Selatan,Maluku Utara,82,18.884999999999998,19.114999999999995,17.17,-1.7149999999999963,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+82.05,Kabupaten Kepulauan Sula,Maluku Utara,82,16.03,15.54,14.79,-1.240000000000002,Relatif stabil,0.0,0.0,0.0,Sanitasi,Seimbang,Air minum,Tetap,Bergeser
+82.06,Kabupaten Halmahera Timur,Maluku Utara,82,25.945,23.284999999999997,21.89,-4.055,Membaik,1.0,1.0,1.0,Air minum,Air minum,Air minum,Tetap,Tetap
+82.07,Kabupaten Pulau Morotai,Maluku Utara,82,20.480000000000004,21.159999999999997,22.799999999999997,2.319999999999993,Memburuk,0.0,0.0,1.0,Sanitasi,Sanitasi,Sanitasi,Memburuk (naik klaster),Tetap
+82.08,Kabupaten Pulau Taliabu,Maluku Utara,82,24.565000000000005,23.57,19.085,-5.480000000000004,Membaik,1.0,1.0,0.0,Sanitasi,Sanitasi,Sanitasi,Membaik (turun klaster),Tetap
+82.71,Kota Ternate,Maluku Utara,82,1.134999999999998,1.7800000000000011,0.7099999999999937,-0.42500000000000426,Relatif stabil,0.0,0.0,0.0,Seimbang,Seimbang,Seimbang,Tetap,Tetap
+82.72,Kota Tidore Kepulauan,Maluku Utara,82,6.710000000000001,7.210000000000001,5.305,-1.4050000000000011,Relatif stabil,0.0,0.0,0.0,Sanitasi,Seimbang,Sanitasi,Tetap,Tetap
+91.03,Kabupaten Jayapura,Papua,91,25.009999999999998,23.945,22.604999999999997,-2.405000000000001,Membaik,1.0,1.0,1.0,Seimbang,Sanitasi,Sanitasi,Tetap,Bergeser
+91.05,Kabupaten Kepulauan Yapen,Papua,91,24.235000000000007,33.045,24.775000000000006,0.5399999999999991,Relatif stabil,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+91.06,Kabupaten Biak Numfor,Papua,91,14.085,9.469999999999999,9.345000000000006,-4.739999999999995,Membaik,0.0,0.0,0.0,Air minum,Air minum,Sanitasi,Tetap,Bergeser
+91.10,Kabupaten Sarmi,Papua,91,17.809999999999995,10.634999999999998,10.880000000000003,-6.929999999999993,Membaik,0.0,0.0,0.0,Sanitasi,Seimbang,Seimbang,Tetap,Bergeser
+91.11,Kabupaten Keerom,Papua,91,45.925,28.660000000000004,24.230000000000004,-21.694999999999993,Membaik,1.0,1.0,1.0,Air minum,Air minum,Air minum,Tetap,Tetap
+91.15,Kabupaten Waropen,Papua,91,16.919999999999995,14.11,13.934999999999995,-2.9849999999999994,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+91.19,Kabupaten Supiori,Papua,91,31.415,26.049999999999997,22.835,-8.579999999999998,Membaik,1.0,1.0,1.0,Air minum,Air minum,Air minum,Tetap,Tetap
+91.20,Kabupaten Mamberamo Raya,Papua,91,40.405,47.290000000000006,47.980000000000004,7.575000000000003,Memburuk,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+91.71,Kota Jayapura,Papua,91,10.555,7.509999999999998,14.344999999999999,3.789999999999999,Memburuk,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+92.02,Kabupaten Manokwari,Papua Barat,92,15.094999999999999,13.235,13.265,-1.8299999999999983,Relatif stabil,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+92.03,Kabupaten Fak Fak,Papua Barat,92,14.170000000000002,14.75,15.284999999999997,1.1149999999999949,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+92.06,Kabupaten Teluk Bintuni,Papua Barat,92,18.305,17.165,16.259999999999998,-2.0450000000000017,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+92.07,Kabupaten Teluk Wondama,Papua Barat,92,59.85,54.17,54.765,-5.085000000000001,Membaik,1.0,1.0,1.0,Air minum,Air minum,Air minum,Tetap,Tetap
+92.08,Kabupaten Kaimana,Papua Barat,92,18.510000000000005,17.104999999999997,15.415,-3.095000000000006,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+92.11,Kabupaten Manokwari Selatan,Papua Barat,92,11.630000000000003,12.57,13.230000000000004,1.6000000000000014,Relatif stabil,0.0,0.0,0.0,Air minum,Air minum,Air minum,Tetap,Tetap
+92.12,Kabupaten Pegunungan Arfak,Papua Barat,92,48.905,38.8,36.815,-12.090000000000003,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+93.01,Kabupaten Merauke,Papua Selatan,93,18.535000000000004,21.215000000000003,16.159999999999997,-2.375000000000007,Membaik,0.0,1.0,0.0,Seimbang,Air minum,Air minum,Tetap,Bergeser
+93.02,Kabupaten Boven Digoel,Papua Selatan,93,34.275000000000006,29.644999999999996,32.464999999999996,-1.8100000000000094,Relatif stabil,1.0,1.0,1.0,Air minum,Air minum,Air minum,Tetap,Tetap
+93.03,Kabupaten Mappi,Papua Selatan,93,59.815,61.185,60.905,1.0900000000000034,Relatif stabil,1.0,1.0,1.0,Sanitasi,Seimbang,Seimbang,Tetap,Bergeser
+93.04,Kabupaten Asmat,Papua Selatan,93,40.31999999999999,40.575,42.449999999999996,2.1300000000000026,Memburuk,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+94.01,Kabupaten Nabire,Papua Tengah,94,11.89,9.64,8.18,-3.710000000000001,Membaik,0.0,0.0,0.0,Seimbang,Air minum,Seimbang,Tetap,Tetap
+94.02,Kabupaten Puncak Jaya,Papua Tengah,94,51.81,50.73,50.29,-1.5200000000000031,Relatif stabil,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+94.03,Kabupaten Paniai,Papua Tengah,94,33.400000000000006,38.919999999999995,40.355,6.954999999999991,Memburuk,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+94.04,Kabupaten Mimika,Papua Tengah,94,13.199999999999996,8.925000000000004,9.530000000000001,-3.6699999999999946,Membaik,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+94.05,Kabupaten Puncak,Papua Tengah,94,81.53999999999999,,,,Data tidak lengkap,1.0,,,Sanitasi,Data tidak lengkap,Data tidak lengkap,Data tidak lengkap,Data tidak lengkap
+94.06,Kabupaten Dogiyai,Papua Tengah,94,54.155,55.725,58.265,4.109999999999999,Memburuk,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+94.07,Kabupaten Intan Jaya,Papua Tengah,94,51.714999999999996,43.155,46.83,-4.884999999999998,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+94.08,Kabupaten Deiyai,Papua Tengah,94,34.144999999999996,41.96,44.949999999999996,10.805,Memburuk,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+95.01,Kabupaten Jayawijaya,Papua Pegunungan,95,59.68000000000001,59.525,52.86,-6.820000000000007,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+95.02,Kabupaten Pegunungan Bintang,Papua Pegunungan,95,46.88,54.655,52.660000000000004,5.780000000000001,Memburuk,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+95.03,Kabupaten Yahukimo,Papua Pegunungan,95,69.13,72.95,70.645,1.5150000000000006,Relatif stabil,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+95.04,Kabupaten Tolikara,Papua Pegunungan,95,,,84.265,,Data tidak lengkap,,,1.0,Data tidak lengkap,Data tidak lengkap,Sanitasi,Data tidak lengkap,Data tidak lengkap
+95.05,Kabupaten Mamberamo Tengah,Papua Pegunungan,95,,,86.845,,Data tidak lengkap,,,1.0,Data tidak lengkap,Data tidak lengkap,Sanitasi,Data tidak lengkap,Data tidak lengkap
+95.06,Kabupaten Yalimo,Papua Pegunungan,95,,62.01,72.01,,Data tidak lengkap,,1.0,1.0,Data tidak lengkap,Sanitasi,Sanitasi,Data tidak lengkap,Data tidak lengkap
+95.07,Kabupaten Lanny Jaya,Papua Pegunungan,95,98.205,,,,Data tidak lengkap,1.0,,,Seimbang,Data tidak lengkap,Data tidak lengkap,Data tidak lengkap,Data tidak lengkap
+95.08,Kabupaten Nduga,Papua Pegunungan,95,87.09,89.09,90.535,3.444999999999993,Memburuk,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+96.01,Kabupaten Sorong,Papua Barat Daya,96,11.015,12.314999999999998,11.655000000000001,0.6400000000000006,Relatif stabil,0.0,0.0,0.0,Air minum,Sanitasi,Seimbang,Tetap,Bergeser
+96.02,Kabupaten Sorong Selatan,Papua Barat Daya,96,54.605,49.525000000000006,48.045,-6.559999999999995,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+96.03,Kabupaten Raja Ampat,Papua Barat Daya,96,28.115000000000002,23.074999999999996,23.205,-4.910000000000004,Membaik,1.0,1.0,1.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
+96.04,Kabupaten Tambrauw,Papua Barat Daya,96,29.97,28.24,30.834999999999997,0.8649999999999984,Relatif stabil,1.0,1.0,1.0,Air minum,Air minum,Air minum,Tetap,Tetap
+96.05,Kabupaten Maybrat,Papua Barat Daya,96,46.935,43.83,40.62,-6.315000000000005,Membaik,1.0,1.0,1.0,Air minum,Air minum,Air minum,Tetap,Tetap
+96.71,Kota Sorong,Papua Barat Daya,96,12.979999999999997,13.660000000000004,13.605000000000004,0.6250000000000071,Relatif stabil,0.0,0.0,0.0,Sanitasi,Sanitasi,Sanitasi,Tetap,Tetap
